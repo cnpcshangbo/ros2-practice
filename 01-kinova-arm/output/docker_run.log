@@ -1,0 +1,117 @@
+Warning: Permanently added '100.119.32.1' (ED25519) to the list of known hosts.
+=== ROS 2 distro ===
+ROS_DISTRO=jazzy
+rclpy import OK
+=== kinematics self-check (inside container) ===
+FK(HOME_Q) ee = [0.6236, 0.0, 0.4737] link points: 9
+geometric Jacobian matches finite differences
+IK -> [0.45, -0.25, 0.35] residual 0.049 mm
+IK -> [0.45, -0.25, 0.12] residual 0.029 mm
+IK -> [0.45, -0.25, 0.4] residual 0.039 mm
+IK -> [0.55, 0.0, 0.45] residual 0.057 mm
+IK -> [0.45, 0.25, 0.4] residual 0.034 mm
+IK -> [0.45, 0.25, 0.12] residual 0.044 mm
+ALL KINEMATICS CHECKS PASSED
+=== starting arm_controller ===
+=== ros2 node list ===
+/arm_controller
+=== ros2 topic list ===
+/arm/ee_pose
+/arm/ee_target
+/arm/ik_error_m
+/arm/phase
+/joint_states
+/parameter_events
+/rosout
+=== starting trajectory_publisher (background, ~22 s) ===
+=== ros2 node list (both nodes up) ===
+/arm_controller
+/trajectory_publisher
+=== ros2 topic echo /joint_states --once ===
+header:
+  stamp:
+    sec: 1797992687
+    nanosec: 383846924
+  frame_id: ''
+name:
+- joint_1
+- joint_2
+- joint_3
+- joint_4
+- joint_5
+- joint_6
+- joint_7
+position:
+- -0.29651305331140837
+- 0.4528430179362193
+- -0.2393507495461104
+- 1.5209171344867227
+- -0.049976163880493404
+- 0.7553811785364194
+- -3.90221050837495e-18
+velocity: []
+effort: []
+---
+=== ros2 topic echo /arm/ee_pose --once ===
+header:
+  stamp:
+    sec: 1797992688
+    nanosec: 183783050
+  frame_id: base_link
+pose:
+  position:
+    x: 0.45003074678242827
+    y: -0.25000507862781496
+    z: 0.12023417629901129
+  orientation:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    w: 1.0
+---
+publisher exit code: 0
+controller exit code: 0
+=== publisher.log ===
+[INFO] [1797992682.638945932] [trajectory_publisher]: trajectory_publisher up: 8 segments, home EE at [0.624, 0.0, 0.474] m, publishing /arm/ee_target @ 20 Hz
+[INFO] [1797992682.683324426] [trajectory_publisher]: phase: 1. Move above the cube -> [0.45, -0.25, 0.35]
+[INFO] [1797992685.733319981] [trajectory_publisher]: phase: 2. Descend to grasp -> [0.45, -0.25, 0.12]
+[INFO] [1797992688.283406165] [trajectory_publisher]: phase: 3. Lift the cube -> [0.45, -0.25, 0.4]
+[INFO] [1797992690.833278533] [trajectory_publisher]: phase: 4. Transfer across -> [0.55, 0.0, 0.45]
+[INFO] [1797992693.883309892] [trajectory_publisher]: phase: 5. Move above place point -> [0.45, 0.25, 0.4]
+[INFO] [1797992696.933480736] [trajectory_publisher]: phase: 6. Descend to place -> [0.45, 0.25, 0.12]
+[INFO] [1797992699.483205241] [trajectory_publisher]: phase: 7. Retreat -> [0.45, 0.25, 0.35]
+[INFO] [1797992702.033299769] [trajectory_publisher]: phase: 8. Return toward home -> [0.6235767648290431, 0.0, 0.4737096367419661]
+[INFO] [1797992705.083308909] [trajectory_publisher]: trajectory complete, published phase=done
+=== controller.log (tail) ===
+[INFO] [1797992688.283628835] [arm_controller]: phase <- 3. Lift the cube
+[INFO] [1797992688.734167515] [arm_controller]: [3. Lift the cube] target=[0.45, -0.25, 0.142] ee=[0.45, -0.25, 0.142] ik_err=0.02 mm iters=1
+[INFO] [1797992689.734117874] [arm_controller]: [3. Lift the cube] target=[0.45, -0.25, 0.295] ee=[0.45, -0.25, 0.295] ik_err=0.04 mm iters=1
+[INFO] [1797992690.734289556] [arm_controller]: [3. Lift the cube] target=[0.45, -0.25, 0.4] ee=[0.45, -0.25, 0.4] ik_err=0.03 mm iters=1
+[INFO] [1797992690.833516874] [arm_controller]: phase <- 4. Transfer across
+[INFO] [1797992691.734298163] [arm_controller]: [4. Transfer across] target=[0.471, -0.198, 0.41] ee=[0.471, -0.198, 0.41] ik_err=0.01 mm iters=1
+[INFO] [1797992692.734272903] [arm_controller]: [4. Transfer across] target=[0.52, -0.074, 0.435] ee=[0.52, -0.074, 0.435] ik_err=0.03 mm iters=1
+[INFO] [1797992693.734230720] [arm_controller]: [4. Transfer across] target=[0.55, -0.001, 0.45] ee=[0.55, -0.001, 0.45] ik_err=0.02 mm iters=1
+[INFO] [1797992693.883582161] [arm_controller]: phase <- 5. Move above place point
+[INFO] [1797992694.734525310] [arm_controller]: [5. Move above place point] target=[0.531, 0.046, 0.441] ee=[0.531, 0.046, 0.441] ik_err=0.03 mm iters=1
+[INFO] [1797992695.734432377] [arm_controller]: [5. Move above place point] target=[0.482, 0.17, 0.416] ee=[0.482, 0.17, 0.416] ik_err=0.03 mm iters=1
+[INFO] [1797992696.734246058] [arm_controller]: [5. Move above place point] target=[0.451, 0.248, 0.4] ee=[0.451, 0.248, 0.4] ik_err=0.03 mm iters=1
+[INFO] [1797992696.933464507] [arm_controller]: phase <- 6. Descend to place
+[INFO] [1797992697.734327559] [arm_controller]: [6. Descend to place] target=[0.45, 0.25, 0.335] ee=[0.45, 0.25, 0.335] ik_err=0.04 mm iters=1
+[INFO] [1797992698.734579756] [arm_controller]: [6. Descend to place] target=[0.45, 0.25, 0.171] ee=[0.45, 0.25, 0.171] ik_err=0.04 mm iters=1
+[INFO] [1797992699.483463845] [arm_controller]: phase <- 7. Retreat
+[INFO] [1797992699.734157240] [arm_controller]: [7. Retreat] target=[0.45, 0.25, 0.126] ee=[0.45, 0.25, 0.126] ik_err=0.03 mm iters=1
+[INFO] [1797992700.734332112] [arm_controller]: [7. Retreat] target=[0.45, 0.25, 0.235] ee=[0.45, 0.25, 0.235] ik_err=0.01 mm iters=1
+[INFO] [1797992701.734416645] [arm_controller]: [7. Retreat] target=[0.45, 0.25, 0.344] ee=[0.45, 0.25, 0.344] ik_err=0.03 mm iters=1
+[INFO] [1797992702.033570281] [arm_controller]: phase <- 8. Return toward home
+[INFO] [1797992702.734113129] [arm_controller]: [8. Return toward home] target=[0.472, 0.218, 0.366] ee=[0.472, 0.218, 0.366] ik_err=0.01 mm iters=1
+[INFO] [1797992703.734362271] [arm_controller]: [8. Return toward home] target=[0.555, 0.099, 0.425] ee=[0.555, 0.099, 0.425] ik_err=0.02 mm iters=2
+[INFO] [1797992704.734107374] [arm_controller]: [8. Return toward home] target=[0.619, 0.006, 0.471] ee=[0.619, 0.006, 0.471] ik_err=0.04 mm iters=1
+[INFO] [1797992705.083526824] [arm_controller]: phase <- done
+[INFO] [1797992705.085324234] [arm_controller]: DONE: 447 targets tracked, max IK error 0.100 mm, 447 rows -> /demo/output/run_log.csv
+=== run_log.csv ===
+448 /demo/output/run_log.csv
+t_s,phase,target_x,target_y,target_z,ee_x,ee_y,ee_z,joint_1,joint_2,joint_3,joint_4,joint_5,joint_6,joint_7,ik_error_m,ik_iters
+3.926,starting,0.62346,-0.00017,0.47362,0.62346,-0.00017,0.47363,-0.00019,0.44968,-0.00012,0.90051,-2e-05,0.45032,-0.0,0.000003,1
+3.976,1. Move above the cube,0.6231,-0.00068,0.47337,0.62311,-0.00068,0.47337,-0.00077,0.4487,-0.00049,0.90206,-9e-05,0.45128,-0.0,0.000009,1
+26.176,8. Return toward home,0.62346,0.00017,0.47362,0.62345,0.00017,0.47362,-0.00529,0.44948,0.0081,0.9012,0.0034,0.44914,-0.0,0.000010,1
+26.226,8. Return toward home,0.62358,0.0,0.47371,0.62357,0.0,0.47371,-0.00537,0.44983,0.00782,0.90064,0.00332,0.44882,-0.0,0.000003,1

@@ -1,0 +1,9 @@
+[INFO] [1797993230.875589447] [cerra_bridge]: cerra_bridge up: ['mckeldin', 'kim', 'bosch'] simulated @ 10.0 Hz
+[INFO] [1797993235.872519750] [cerra_bridge]: published {'mckeldin': 50, 'kim': 50, 'bosch': 50}
+[INFO] [1797993240.872568194] [cerra_bridge]: published {'mckeldin': 100, 'kim': 100, 'bosch': 100}
+[INFO] [1797993245.871599955] [cerra_bridge]: published {'mckeldin': 150, 'kim': 150, 'bosch': 150}
+[INFO] [1797993250.871560752] [cerra_bridge]: published {'mckeldin': 200, 'kim': 200, 'bosch': 200}
+[INFO] [1797993255.871777762] [cerra_bridge]: published {'mckeldin': 250, 'kim': 250, 'bosch': 250}
+[INFO] [1797993260.871582066] [cerra_bridge]: published {'mckeldin': 300, 'kim': 300, 'bosch': 300}
+[INFO] [1797993265.871548554] [cerra_bridge]: published {'mckeldin': 350, 'kim': 350, 'bosch': 350}
+[INFO] [1797993270.871583628] [cerra_bridge]: published {'mckeldin': 400, 'kim': 400, 'bosch': 400}

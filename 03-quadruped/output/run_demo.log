@@ -1,0 +1,29 @@
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-12-23-02-33-24-299707-cb8c53af60fb-2416
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [quadruped_controller-1]: process started with pid [2421]
+[INFO] [cmd_vel_publisher-2]: process started with pid [2422]
+[INFO] [odom_monitor-3]: process started with pid [2423]
+[cmd_vel_publisher-2] [INFO] [1797993204.531453351] [cmd_vel_publisher]: cmd_vel_publisher up, profile=full
+[odom_monitor-3] [INFO] [1797993204.531584288] [odom_monitor]: odom_monitor up
+[quadruped_controller-1] [INFO] [1797993204.922194447] [quadruped_controller]: quadruped_controller up: kp=150.0 kd=4.0 gait_freq=2.2 render=True
+[cmd_vel_publisher-2] [INFO] [1797993205.544154771] [cmd_vel_publisher]: t=0.0s phase=stand vx=0.0 omega=0.0
+[odom_monitor-3] [INFO] [1797993209.787537313] [odom_monitor]: cmd_msgs=19 odom_msgs=100 pos=(-0.01,-0.00,0.29) actual_vx=-0.00 omega=0.00
+[cmd_vel_publisher-2] [INFO] [1797993210.009957687] [cmd_vel_publisher]: t=2.0s phase=forward 0.4 m/s vx=0.4 omega=0.0
+[odom_monitor-3] [INFO] [1797993214.209943906] [odom_monitor]: cmd_msgs=40 odom_msgs=201 pos=(0.70,-0.00,0.29) actual_vx=0.37 omega=-0.29
+[odom_monitor-3] [INFO] [1797993218.399862695] [odom_monitor]: cmd_msgs=59 odom_msgs=301 pos=(1.55,-0.00,0.29) actual_vx=0.38 omega=0.35
+[odom_monitor-3] [INFO] [1797993222.519142454] [odom_monitor]: cmd_msgs=79 odom_msgs=401 pos=(2.40,-0.00,0.28) actual_vx=0.53 omega=0.22
+[cmd_vel_publisher-2] [INFO] [1797993222.813802638] [cmd_vel_publisher]: t=8.0s phase=forward + turn left vx=0.2 omega=0.5
+[odom_monitor-3] [INFO] [1797993226.351412515] [odom_monitor]: cmd_msgs=99 odom_msgs=500 pos=(2.74,0.10,0.28) actual_vx=0.15 omega=0.15
+[odom_monitor-3] [INFO] [1797993230.010243071] [odom_monitor]: cmd_msgs=120 odom_msgs=601 pos=(2.86,0.41,0.29) actual_vx=0.17 omega=0.65
+[cmd_vel_publisher-2] [INFO] [1797993230.301463213] [cmd_vel_publisher]: t=12.0s phase=forward 0.3 m/s vx=0.3 omega=0.0
+[odom_monitor-3] [INFO] [1797993234.188460693] [odom_monitor]: cmd_msgs=139 odom_msgs=700 pos=(2.76,0.95,0.29) actual_vx=0.24 omega=-0.33
+[cmd_vel_publisher-2] [INFO] [1797993236.523203480] [cmd_vel_publisher]: t=15.0s phase=stop vx=0.0 omega=0.0
+[odom_monitor-3] [INFO] [1797993238.261796681] [odom_monitor]: cmd_msgs=159 odom_msgs=801 pos=(2.69,1.29,0.29) actual_vx=0.00 omega=0.00
+[odom_monitor-3] [INFO] [1797993242.389502762] [odom_monitor]: cmd_msgs=179 odom_msgs=901 pos=(2.69,1.29,0.29) actual_vx=-0.00 omega=0.00
+[cmd_vel_publisher-2] [INFO] [1797993242.592912473] [cmd_vel_publisher]: t=18.0s phase=done vx=0.0 omega=0.0
+[quadruped_controller-1] [INFO] [1797993244.436013558] [quadruped_controller]: done: {"gait_freq_hz": 2.2, "kp": 150.0, "kd": 4.0, "duration_s": 19.0, "frames_rendered": 380, "final_x_m": 2.6943, "final_y_m": 1.2899, "final_z_m": 0.2935, "final_yaw_deg": 100.72, "distance_travelled_m": 4.148, "fwd_cmd_vx": 0.4, "fwd_steady_actual_vx_mean": 0.4219, "fwd_steady_vx_rmse": 0.0589}
+[INFO] [quadruped_controller-1]: process has finished cleanly [pid 2421]
+[INFO] [odom_monitor-3]: sending signal 'SIGINT' to process[odom_monitor-3]
+[INFO] [cmd_vel_publisher-2]: sending signal 'SIGINT' to process[cmd_vel_publisher-2]
+[INFO] [cmd_vel_publisher-2]: process has finished cleanly [pid 2422]
+[INFO] [odom_monitor-3]: process has finished cleanly [pid 2423]

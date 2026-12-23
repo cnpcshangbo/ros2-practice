@@ -1,0 +1,81 @@
+Warning: Permanently added '100.119.32.1' (ED25519) to the list of known hosts.
+=== ROS 2 distro ===
+ROS_DISTRO=jazzy
+rclpy + message_filters OK
+ros2 bag OK
+=== scene self-check ===
+OK points=20666 car_points=222 img_std=44.6 car_y -15.0->-3.8
+=== starting sync_monitor_node ===
+=== starting rosbag2 record (14 s) ===
+=== starting synthetic_sensor_node (12 s) ===
+=== ros2 node list ===
+/rosbag2_recorder
+/sync_monitor_node
+/synthetic_sensor_node
+=== ros2 topic list ===
+/camera/camera_info
+/camera/image_raw
+/events/write_split
+/parameter_events
+/points
+/rosout
+/sync/status
+=== ros2 topic info /points ===
+Type: sensor_msgs/msg/PointCloud2
+Publisher count: 1
+Subscription count: 2
+=== ros2 topic hz /points ===
+average rate: 10.002
+	min: 0.100s max: 0.100s std dev: 0.00022s window: 12
+average rate: 10.002
+	min: 0.100s max: 0.100s std dev: 0.00024s window: 23
+average rate: 10.001
+	min: 0.100s max: 0.100s std dev: 0.00022s window: 34
+=== ros2 topic echo /sync/status --once ===
+data: '{"pair": 104, "dt_ms": 12.0, "mean_abs_dt_ms": 12.0, "n_points": 20666, "image": "640x360", "synthetic": true}'
+---
+sensor exit code: 0
+rosbag exit code: 124 (124=timeout stop, expected)
+monitor exit code: 0
+=== ros2 bag info ===
+
+Files:             bag_0.mcap.zstd
+Bag size:          25.7 MiB
+Storage id:        mcap
+ROS Distro:        jazzy
+Duration:          11.500931300s
+Start:             Dec 23 2026 02:28:28.591575860 (1797992908.591575860)
+End:               Dec 23 2026 02:28:40.092507160 (1797992920.092507160)
+Messages:          460
+Topic information: Topic: /camera/camera_info | Type: sensor_msgs/msg/CameraInfo | Count: 116 | Serialization Format: cdr
+                   Topic: /camera/image_raw | Type: sensor_msgs/msg/Image | Count: 115 | Serialization Format: cdr
+                   Topic: /points | Type: sensor_msgs/msg/PointCloud2 | Count: 115 | Serialization Format: cdr
+                   Topic: /sync/status | Type: std_msgs/msg/String | Count: 114 | Serialization Format: cdr
+Service:           0
+Service information: 
+=== sync_log.csv ===
+116 /demo/output/sync_log.csv
+pair,points_stamp_s,image_stamp_s,dt_ms,n_points,image_w,image_h
+1,1797992908.652158,1797992908.664159,12.00,20666,640,360
+2,1797992908.752167,1797992908.764167,12.00,20666,640,360
+3,1797992908.852247,1797992908.864247,12.00,20666,640,360
+114,1797992919.952308,1797992919.964308,12.00,20666,640,360
+115,1797992920.052323,1797992920.064323,12.00,20666,640,360
+=== sensor.log (tail) ===
+[INFO] [1797992915.292219013] [synthetic_sensor_node]: t=  7.1s frame=70 points=20666 image=640x360
+[INFO] [1797992916.291689458] [synthetic_sensor_node]: t=  8.1s frame=80 points=20666 image=640x360
+[INFO] [1797992917.292082968] [synthetic_sensor_node]: t=  9.1s frame=90 points=20666 image=640x360
+[INFO] [1797992918.292246961] [synthetic_sensor_node]: t= 10.1s frame=100 points=20666 image=640x360
+[INFO] [1797992919.291806706] [synthetic_sensor_node]: t= 11.1s frame=110 points=20666 image=640x360
+[INFO] [1797992920.152449237] [synthetic_sensor_node]: duration reached, shutting down
+=== sync_monitor.log (tail) ===
+[INFO] [1797992914.604052867] [sync_monitor_node]: sync {'pair': 60, 'dt_ms': 12.0, 'mean_abs_dt_ms': 12.0, 'n_points': 20666, 'image': '640x360', 'synthetic': True}
+[INFO] [1797992915.592882150] [sync_monitor_node]: sync {'pair': 70, 'dt_ms': 12.0, 'mean_abs_dt_ms': 12.0, 'n_points': 20666, 'image': '640x360', 'synthetic': True}
+[INFO] [1797992916.603181511] [sync_monitor_node]: sync {'pair': 80, 'dt_ms': 12.0, 'mean_abs_dt_ms': 12.0, 'n_points': 20666, 'image': '640x360', 'synthetic': True}
+[INFO] [1797992917.604051402] [sync_monitor_node]: sync {'pair': 90, 'dt_ms': 12.0, 'mean_abs_dt_ms': 12.0, 'n_points': 20666, 'image': '640x360', 'synthetic': True}
+[INFO] [1797992918.603493068] [sync_monitor_node]: sync {'pair': 100, 'dt_ms': 12.0, 'mean_abs_dt_ms': 12.0, 'n_points': 20666, 'image': '640x360', 'synthetic': True}
+[INFO] [1797992919.604653914] [sync_monitor_node]: sync {'pair': 110, 'dt_ms': 12.0, 'mean_abs_dt_ms': 12.0, 'n_points': 20666, 'image': '640x360', 'synthetic': True}
+=== bag files ===
+total 26M
+-rw-r--r-- 1 root ubuntu  26M Dec 23 02:28 bag_0.mcap.zstd
+-rw-r--r-- 1 root ubuntu 3.5K Dec 23 02:28 metadata.yaml

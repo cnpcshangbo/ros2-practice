@@ -1,0 +1,1 @@
+[INFO] [1797993274.939049025] [demo_recorder]: DONE {'duration_s': 16.0, 'annotated_msgs': {'mckeldin': 160, 'kim': 160, 'bosch': 160}, 'detections': {'mckeldin': {'msgs': 160, 'total_dets': 329, 'max_dets': 3}, 'kim': {'msgs': 160, 'total_dets': 215, 'max_dets': 2}, 'bosch': {'msgs': 160, 'total_dets': 372, 'max_dets': 3}}, 'triplets_saved': 115}

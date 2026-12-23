@@ -1,0 +1,109 @@
+<?xml version="1.0"?>
+<!--
+  Simplified Kinova Gen3-INSPIRED 7-DOF arm (ROS2 practice project, Dec 2026).
+  This is a hand-written exercise model: alternating Z/Y joint axes and
+  ~0.9 m reach like a Gen3, but round-number link lengths, cylinder visuals,
+  placeholder inertias and symmetric joint limits. It is NOT Kinova's
+  official kortex URDF and must not be used to control real hardware.
+  Joint origins/axes match kinova_arm_demo/kinematics.py exactly, so
+  /joint_states from the controller node drives this model correctly.
+-->
+<robot name="gen3_inspired_7dof">
+  <link name="base_link">
+    <visual><origin xyz="0 0 0.025"/><geometry><cylinder radius="0.09" length="0.05"/></geometry>
+      <material name="dark"><color rgba="0.25 0.25 0.28 1"/></material></visual>
+    <inertial><mass value="2.0"/><inertia ixx="0.01" ixy="0" ixz="0" iyy="0.01" iyz="0" izz="0.01"/></inertial>
+  </link>
+  <link name="link_1">
+    <visual><origin xyz="0 0 0.050"/><geometry><cylinder radius="0.055" length="0.10"/></geometry>
+      <material name="arm"><color rgba="0.85 0.45 0.15 1"/></material></visual>
+    <collision><origin xyz="0 0 0.050"/><geometry><cylinder radius="0.055" length="0.10"/></geometry></collision>
+    <inertial><origin xyz="0 0 0.050"/><mass value="1.0"/>
+      <inertia ixx="0.005" ixy="0" ixz="0" iyy="0.005" iyz="0" izz="0.002"/></inertial>
+  </link>
+  <joint name="joint_1" type="revolute">
+    <parent link="base_link"/><child link="link_1"/>
+    <origin xyz="0 0 0.00"/><axis xyz="0 0 1"/>
+    <limit lower="-2.6" upper="2.6" effort="10" velocity="1.0"/>
+  </joint>
+  <link name="link_2">
+    <visual><origin xyz="0 0 0.050"/><geometry><cylinder radius="0.05" length="0.10"/></geometry>
+      <material name="arm"><color rgba="0.85 0.45 0.15 1"/></material></visual>
+    <collision><origin xyz="0 0 0.050"/><geometry><cylinder radius="0.050" length="0.10"/></geometry></collision>
+    <inertial><origin xyz="0 0 0.050"/><mass value="1.0"/>
+      <inertia ixx="0.005" ixy="0" ixz="0" iyy="0.005" iyz="0" izz="0.002"/></inertial>
+  </link>
+  <joint name="joint_2" type="revolute">
+    <parent link="link_1"/><child link="link_2"/>
+    <origin xyz="0 0 0.10"/><axis xyz="0 1 0"/>
+    <limit lower="-2.6" upper="2.6" effort="10" velocity="1.0"/>
+  </joint>
+  <link name="link_3">
+    <visual><origin xyz="0 0 0.140"/><geometry><cylinder radius="0.045" length="0.28"/></geometry>
+      <material name="arm"><color rgba="0.85 0.45 0.15 1"/></material></visual>
+    <collision><origin xyz="0 0 0.140"/><geometry><cylinder radius="0.045" length="0.28"/></geometry></collision>
+    <inertial><origin xyz="0 0 0.140"/><mass value="1.0"/>
+      <inertia ixx="0.005" ixy="0" ixz="0" iyy="0.005" iyz="0" izz="0.002"/></inertial>
+  </link>
+  <joint name="joint_3" type="revolute">
+    <parent link="link_2"/><child link="link_3"/>
+    <origin xyz="0 0 0.10"/><axis xyz="0 0 1"/>
+    <limit lower="-2.6" upper="2.6" effort="10" velocity="1.0"/>
+  </joint>
+  <link name="link_4">
+    <visual><origin xyz="0 0 0.015"/><geometry><cylinder radius="0.04" length="0.03"/></geometry>
+      <material name="arm"><color rgba="0.85 0.45 0.15 1"/></material></visual>
+    <collision><origin xyz="0 0 0.015"/><geometry><cylinder radius="0.040" length="0.03"/></geometry></collision>
+    <inertial><origin xyz="0 0 0.015"/><mass value="1.0"/>
+      <inertia ixx="0.005" ixy="0" ixz="0" iyy="0.005" iyz="0" izz="0.002"/></inertial>
+  </link>
+  <joint name="joint_4" type="revolute">
+    <parent link="link_3"/><child link="link_4"/>
+    <origin xyz="0 0 0.28"/><axis xyz="0 1 0"/>
+    <limit lower="-2.6" upper="2.6" effort="10" velocity="1.0"/>
+  </joint>
+  <link name="link_5">
+    <visual><origin xyz="0 0 0.140"/><geometry><cylinder radius="0.038" length="0.28"/></geometry>
+      <material name="arm"><color rgba="0.85 0.45 0.15 1"/></material></visual>
+    <collision><origin xyz="0 0 0.140"/><geometry><cylinder radius="0.038" length="0.28"/></geometry></collision>
+    <inertial><origin xyz="0 0 0.140"/><mass value="1.0"/>
+      <inertia ixx="0.005" ixy="0" ixz="0" iyy="0.005" iyz="0" izz="0.002"/></inertial>
+  </link>
+  <joint name="joint_5" type="revolute">
+    <parent link="link_4"/><child link="link_5"/>
+    <origin xyz="0 0 0.03"/><axis xyz="0 0 1"/>
+    <limit lower="-2.6" upper="2.6" effort="10" velocity="1.0"/>
+  </joint>
+  <link name="link_6">
+    <visual><origin xyz="0 0 0.015"/><geometry><cylinder radius="0.032" length="0.03"/></geometry>
+      <material name="arm"><color rgba="0.85 0.45 0.15 1"/></material></visual>
+    <collision><origin xyz="0 0 0.015"/><geometry><cylinder radius="0.032" length="0.03"/></geometry></collision>
+    <inertial><origin xyz="0 0 0.015"/><mass value="1.0"/>
+      <inertia ixx="0.005" ixy="0" ixz="0" iyy="0.005" iyz="0" izz="0.002"/></inertial>
+  </link>
+  <joint name="joint_6" type="revolute">
+    <parent link="link_5"/><child link="link_6"/>
+    <origin xyz="0 0 0.28"/><axis xyz="0 1 0"/>
+    <limit lower="-2.6" upper="2.6" effort="10" velocity="1.0"/>
+  </joint>
+  <link name="link_7">
+    <visual><origin xyz="0 0 0.040"/><geometry><cylinder radius="0.028" length="0.08"/></geometry>
+      <material name="arm"><color rgba="0.85 0.45 0.15 1"/></material></visual>
+    <collision><origin xyz="0 0 0.040"/><geometry><cylinder radius="0.028" length="0.08"/></geometry></collision>
+    <inertial><origin xyz="0 0 0.040"/><mass value="1.0"/>
+      <inertia ixx="0.005" ixy="0" ixz="0" iyy="0.005" iyz="0" izz="0.002"/></inertial>
+  </link>
+  <joint name="joint_7" type="revolute">
+    <parent link="link_6"/><child link="link_7"/>
+    <origin xyz="0 0 0.03"/><axis xyz="0 0 1"/>
+    <limit lower="-2.6" upper="2.6" effort="10" velocity="1.0"/>
+  </joint>
+  <link name="tool_tip">
+    <visual><geometry><sphere radius="0.025"/></geometry>
+      <material name="tool"><color rgba="0.1 0.5 0.9 1"/></material></visual>
+  </link>
+  <joint name="tool_joint" type="fixed">
+    <parent link="link_7"/><child link="tool_tip"/>
+    <origin xyz="0 0 0.13"/><!-- 0.08 wrist-to-flange + 0.05 flange-to-tip -->
+  </joint>
+</robot>

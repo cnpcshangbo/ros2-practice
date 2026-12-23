@@ -1,0 +1,10 @@
+[INFO] [1797992682.638945932] [trajectory_publisher]: trajectory_publisher up: 8 segments, home EE at [0.624, 0.0, 0.474] m, publishing /arm/ee_target @ 20 Hz
+[INFO] [1797992682.683324426] [trajectory_publisher]: phase: 1. Move above the cube -> [0.45, -0.25, 0.35]
+[INFO] [1797992685.733319981] [trajectory_publisher]: phase: 2. Descend to grasp -> [0.45, -0.25, 0.12]
+[INFO] [1797992688.283406165] [trajectory_publisher]: phase: 3. Lift the cube -> [0.45, -0.25, 0.4]
+[INFO] [1797992690.833278533] [trajectory_publisher]: phase: 4. Transfer across -> [0.55, 0.0, 0.45]
+[INFO] [1797992693.883309892] [trajectory_publisher]: phase: 5. Move above place point -> [0.45, 0.25, 0.4]
+[INFO] [1797992696.933480736] [trajectory_publisher]: phase: 6. Descend to place -> [0.45, 0.25, 0.12]
+[INFO] [1797992699.483205241] [trajectory_publisher]: phase: 7. Retreat -> [0.45, 0.25, 0.35]
+[INFO] [1797992702.033299769] [trajectory_publisher]: phase: 8. Return toward home -> [0.6235767648290431, 0.0, 0.4737096367419661]
+[INFO] [1797992705.083308909] [trajectory_publisher]: trajectory complete, published phase=done

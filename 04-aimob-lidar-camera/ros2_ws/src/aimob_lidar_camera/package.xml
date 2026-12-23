@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>aimob_lidar_camera</name>
+  <version>0.1.0</version>
+  <description>ROS 2 practice (Dec 2026): synthetic OS-1-128-like LiDAR +
+  Axis-like camera publishers, approximate-time sync monitor, rosbag2
+  recording. Synthetic data only; not lab recordings.</description>
+  <maintainer email="bshang@umd.edu">Bo Shang</maintainer>
+  <license>MIT</license>
+  <depend>rclpy</depend>
+  <depend>sensor_msgs</depend>
+  <depend>std_msgs</depend>
+  <depend>message_filters</depend>
+  <export><build_type>ament_python</build_type></export>
+</package>

@@ -1,0 +1,25 @@
+[INFO] [1797993230.879487436] [cerra_detector]: cerra_detector up
+[INFO] [1797993235.879368931] [cerra_detector]: mckeldin frame 50 dets=3
+[INFO] [1797993235.898243926] [cerra_detector]: kim frame 50 dets=1
+[INFO] [1797993235.920800813] [cerra_detector]: bosch frame 50 dets=3
+[INFO] [1797993240.876791725] [cerra_detector]: mckeldin frame 100 dets=2
+[INFO] [1797993240.881932761] [cerra_detector]: kim frame 100 dets=1
+[INFO] [1797993240.894468227] [cerra_detector]: bosch frame 100 dets=2
+[INFO] [1797993245.878776701] [cerra_detector]: mckeldin frame 150 dets=2
+[INFO] [1797993245.895138201] [cerra_detector]: kim frame 150 dets=2
+[INFO] [1797993245.906361250] [cerra_detector]: bosch frame 150 dets=2
+[INFO] [1797993250.877521367] [cerra_detector]: mckeldin frame 200 dets=2
+[INFO] [1797993250.888317783] [cerra_detector]: kim frame 200 dets=1
+[INFO] [1797993250.906403204] [cerra_detector]: bosch frame 200 dets=2
+[INFO] [1797993255.875258816] [cerra_detector]: mckeldin frame 250 dets=0
+[INFO] [1797993255.885931012] [cerra_detector]: kim frame 250 dets=1
+[INFO] [1797993255.906001785] [cerra_detector]: bosch frame 250 dets=2
+[INFO] [1797993260.877436834] [cerra_detector]: mckeldin frame 300 dets=2
+[INFO] [1797993260.887400916] [cerra_detector]: kim frame 300 dets=1
+[INFO] [1797993260.898419876] [cerra_detector]: bosch frame 300 dets=2
+[INFO] [1797993265.876553183] [cerra_detector]: mckeldin frame 350 dets=2
+[INFO] [1797993265.884022205] [cerra_detector]: kim frame 350 dets=1
+[INFO] [1797993265.898828974] [cerra_detector]: bosch frame 350 dets=3
+[INFO] [1797993270.876087996] [cerra_detector]: mckeldin frame 400 dets=2
+[INFO] [1797993270.883926899] [cerra_detector]: kim frame 400 dets=1
+[INFO] [1797993270.899653507] [cerra_detector]: bosch frame 400 dets=2

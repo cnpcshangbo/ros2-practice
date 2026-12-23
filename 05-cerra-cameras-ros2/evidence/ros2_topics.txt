@@ -1,0 +1,39 @@
+== ros2 node list
+/cerra_bridge
+/cerra_detector
+== ros2 topic list
+/cerra/cam_bosch/detections
+/cerra/cam_bosch/image_annotated
+/cerra/cam_bosch/image_raw
+/cerra/cam_kim/detections
+/cerra/cam_kim/image_annotated
+/cerra/cam_kim/image_raw
+/cerra/cam_mckeldin/detections
+/cerra/cam_mckeldin/image_annotated
+/cerra/cam_mckeldin/image_raw
+/parameter_events
+/rosout
+== topic hz (3 s each)
+-- /cerra/cam_mckeldin/image_raw
+average rate: 9.092
+	min: 0.099s max: 0.200s std dev: 0.03007s window: 10
+average rate: 9.520
+-- /cerra/cam_kim/image_raw
+average rate: 10.002
+	min: 0.098s max: 0.102s std dev: 0.00099s window: 12
+average rate: 10.002
+-- /cerra/cam_bosch/image_raw
+average rate: 10.002
+	min: 0.099s max: 0.101s std dev: 0.00050s window: 12
+average rate: 10.000
+-- /cerra/cam_kim/image_annotated
+average rate: 9.997
+	min: 0.099s max: 0.100s std dev: 0.00037s window: 11
+average rate: 10.010
+-- /cerra/cam_kim/detections
+average rate: 9.990
+	min: 0.099s max: 0.101s std dev: 0.00035s window: 11
+average rate: 9.976
+== one detections msg
+data: '{"camera": "kim", "frame": 277, "detections": [{"x_min": 207, "y_min": 150, "x_max": 295, "y_max": 214, "area_px": 3036, "label"...'
+---

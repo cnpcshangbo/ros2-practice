@@ -1,0 +1,38 @@
+=== ros2 depth-camera practice demo (Dec 2026, simulated depth) ===
+[INFO] [1797993042.384695149] [depth_obstacle_node]: depth_obstacle_node: simulated RGB-D (Dec 2026 practice), 5.0 Hz, max_frames=60
+[INFO] [1797993042.779374879] [depth_obstacle_node]: frame 0 t=0.0s points=13744 plane_height=1.199 m obstacles=5 nearest=1.906 m
+[INFO] [1797993042.785675898] [detection_listener]: rx #1 frame=0 obstacles=5 nearest=1.906 m cloud_pts=None
+[INFO] [1797993044.447086854] [detection_listener]: rx #10 frame=9 obstacles=5 nearest=1.809 m cloud_pts=13806
+[INFO] [1797993044.649620490] [depth_obstacle_node]: frame 10 t=2.0s points=13714 plane_height=1.199 m obstacles=5 nearest=1.784 m
+--- ros2 topic list -v ---
+[INFO] [1797993046.448747265] [detection_listener]: rx #20 frame=19 obstacles=5 nearest=1.724 m cloud_pts=13077
+[INFO] [1797993046.649201595] [depth_obstacle_node]: frame 20 t=4.0s points=12785 plane_height=1.200 m obstacles=5 nearest=1.718 m
+Published topics:
+ * /camera/color/image_raw [sensor_msgs/msg/Image] 1 publisher
+ * /camera/depth/camera_info [sensor_msgs/msg/CameraInfo] 1 publisher
+ * /camera/depth/image_raw [sensor_msgs/msg/Image] 1 publisher
+ * /camera/depth/points [sensor_msgs/msg/PointCloud2] 1 publisher
+ * /detections [std_msgs/msg/String] 1 publisher
+ * /obstacle_markers [visualization_msgs/msg/MarkerArray] 1 publisher
+ * /parameter_events [rcl_interfaces/msg/ParameterEvent] 4 publishers
+ * /rosout [rcl_interfaces/msg/Log] 4 publishers
+
+Subscribed topics:
+ * /camera/depth/points [sensor_msgs/msg/PointCloud2] 1 subscriber
+ * /detections [std_msgs/msg/String] 1 subscriber
+
+--- ros2 topic echo --once --full-length /detections ---
+data: '{"practice_project": "ROS2 depth-camera demo, Dec 2026, simulated depth", "frame": 26, "scene_t_s": 5.2, "plane": {"normal_camera": [4.3e-05, -0.990291, -0.139008], "offset_m": -1.199, "camera_height_m": 1.199, "inlier_ratio": 0.537, "n_inliers": 6318}, "obstacles": [{"id": 0, "n_points": 377, "centroid_camera_m": [0.603, 0.598, 1.696], "bbox_min_camera_m": [0.445, 0.539, 1.493], "bbox_max_camera_m": [0.845, 0.825, 1.932], "bbox_size_m": [0.4, 0.285, 0.439], "height_above_ground_m": 0.406, "range_to_centroid_m": 1.897, "nearest_point_m": 1.684, "azimuth_deg": 19.6}, {"id": 1, "n_points": 1734, "centroid_camera_m": [-0.657, 0.422, 2.036], "bbox_min_camera_m": [-1.103, 0.155, 1.797], "bbox_max_camera_m": [-0.399, 0.858, 2.542], "bbox_size_m": [0.704, 0.703, 0.745], "height_above_ground_m": 0.705, "range_to_centroid_m": 2.181, "nearest_point_m": 1.869, "azimuth_deg": -17.9}, {"id": 2, "n_points": 911, "centroid_camera_m": [-0.214, 0.365, 2.949], "bbox_min_camera_m": [-0.55, 0.126, 2.8], "bbox_max_camera_m": [0.052, 0.744, 3.434], "bbox_size_m": [0.601, 0.618, 0.634], "height_above_ground_m": 0.605, "range_to_centroid_m": 2.98, "nearest_point_m": 2.819, "azimuth_deg": -4.2}, {"id": 3, "n_points": 1852, "centroid_camera_m": [1.274, 0.066, 3.858], "bbox_min_camera_m": [1.062, -0.486, 3.677], "bbox_max_camera_m": [1.631, 0.611, 4.421], "bbox_size_m": [0.569, 1.096, 0.744], "height_above_ground_m": 1.101, "range_to_centroid_m": 4.064, "nearest_point_m": 3.861, "azimuth_deg": 18.3}, {"id": 4, "n_points": 458, "centroid_camera_m": [1.95, 0.278, 4.161], "bbox_min_camera_m": [1.764, -0.008, 4.044], "bbox_max_camera_m": [2.201, 0.553, 4.376], "bbox_size_m": [0.437, 0.561, 0.332], "height_above_ground_m": 0.599, "range_to_centroid_m": 4.603, "nearest_point_m": 4.466, "azimuth_deg": 25.1}], "n_raw_points": 35852, "n_downsampled_points": 11756}'
+---
+
+[INFO] [1797993048.445309253] [detection_listener]: rx #30 frame=29 obstacles=5 nearest=1.658 m cloud_pts=11395
+[INFO] [1797993048.647709645] [depth_obstacle_node]: frame 30 t=6.0s points=11331 plane_height=1.199 m obstacles=5 nearest=1.648 m
+[INFO] [1797993050.446738888] [detection_listener]: rx #40 frame=39 obstacles=5 nearest=1.599 m cloud_pts=11607
+[INFO] [1797993050.649671708] [depth_obstacle_node]: frame 40 t=8.0s points=13610 plane_height=1.199 m obstacles=5 nearest=1.909 m
+[INFO] [1797993052.448407651] [detection_listener]: rx #50 frame=49 obstacles=5 nearest=1.799 m cloud_pts=13731
+[INFO] [1797993052.648844045] [depth_obstacle_node]: frame 50 t=10.0s points=13719 plane_height=1.200 m obstacles=5 nearest=1.79 m
+[INFO] [1797993054.449788911] [detection_listener]: rx #60 frame=59 obstacles=5 nearest=1.724 m cloud_pts=13010
+[INFO] [1797993054.449834286] [depth_obstacle_node]: frame 59 t=11.8s points=12942 plane_height=1.199 m obstacles=5 nearest=1.724 m
+[INFO] [1797993054.450025072] [depth_obstacle_node]: published 60 frames, shutting down
+SUMMARY detections_rx=60 pointcloud2_rx=58 obstacles_per_frame min=5 max=5 plane_height_m min=1.199 max=1.200 output=results/ros2_detections.jsonl
+node_rc=0 listener_rc=0

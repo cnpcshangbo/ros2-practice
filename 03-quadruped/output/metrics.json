@@ -1,0 +1,15 @@
+{
+  "gait_freq_hz": 2.2,
+  "kp": 150.0,
+  "kd": 4.0,
+  "duration_s": 19.0,
+  "frames_rendered": 380,
+  "final_x_m": 2.6943,
+  "final_y_m": 1.2899,
+  "final_z_m": 0.2935,
+  "final_yaw_deg": 100.72,
+  "distance_travelled_m": 4.148,
+  "fwd_cmd_vx": 0.4,
+  "fwd_steady_actual_vx_mean": 0.4219,
+  "fwd_steady_vx_rmse": 0.0589
+}

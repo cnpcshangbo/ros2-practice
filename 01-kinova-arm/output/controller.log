@@ -1,0 +1,34 @@
+[INFO] [1797992678.817110838] [arm_controller]: arm_controller up: home EE [0.624, 0.0, 0.474] m, waiting on /arm/ee_target, log -> /demo/output/run_log.csv
+[INFO] [1797992682.734241391] [arm_controller]: [starting] target=[0.623, -0.0, 0.474] ee=[0.623, -0.0, 0.474] ik_err=0.00 mm iters=1
+[INFO] [1797992682.734452081] [arm_controller]: phase <- 1. Move above the cube
+[INFO] [1797992683.734072226] [arm_controller]: [1. Move above the cube] target=[0.576, -0.068, 0.44] ee=[0.576, -0.068, 0.44] ik_err=0.04 mm iters=1
+[INFO] [1797992684.734378809] [arm_controller]: [1. Move above the cube] target=[0.49, -0.193, 0.378] ee=[0.49, -0.193, 0.378] ik_err=0.04 mm iters=1
+[INFO] [1797992685.733462579] [arm_controller]: phase <- 2. Descend to grasp
+[INFO] [1797992685.734329421] [arm_controller]: [2. Descend to grasp] target=[0.45, -0.25, 0.35] ee=[0.45, -0.25, 0.35] ik_err=0.04 mm iters=0
+[INFO] [1797992686.734248002] [arm_controller]: [2. Descend to grasp] target=[0.45, -0.25, 0.271] ee=[0.45, -0.25, 0.271] ik_err=0.04 mm iters=1
+[INFO] [1797992687.734296794] [arm_controller]: [2. Descend to grasp] target=[0.45, -0.25, 0.142] ee=[0.45, -0.25, 0.142] ik_err=0.02 mm iters=1
+[INFO] [1797992688.283628835] [arm_controller]: phase <- 3. Lift the cube
+[INFO] [1797992688.734167515] [arm_controller]: [3. Lift the cube] target=[0.45, -0.25, 0.142] ee=[0.45, -0.25, 0.142] ik_err=0.02 mm iters=1
+[INFO] [1797992689.734117874] [arm_controller]: [3. Lift the cube] target=[0.45, -0.25, 0.295] ee=[0.45, -0.25, 0.295] ik_err=0.04 mm iters=1
+[INFO] [1797992690.734289556] [arm_controller]: [3. Lift the cube] target=[0.45, -0.25, 0.4] ee=[0.45, -0.25, 0.4] ik_err=0.03 mm iters=1
+[INFO] [1797992690.833516874] [arm_controller]: phase <- 4. Transfer across
+[INFO] [1797992691.734298163] [arm_controller]: [4. Transfer across] target=[0.471, -0.198, 0.41] ee=[0.471, -0.198, 0.41] ik_err=0.01 mm iters=1
+[INFO] [1797992692.734272903] [arm_controller]: [4. Transfer across] target=[0.52, -0.074, 0.435] ee=[0.52, -0.074, 0.435] ik_err=0.03 mm iters=1
+[INFO] [1797992693.734230720] [arm_controller]: [4. Transfer across] target=[0.55, -0.001, 0.45] ee=[0.55, -0.001, 0.45] ik_err=0.02 mm iters=1
+[INFO] [1797992693.883582161] [arm_controller]: phase <- 5. Move above place point
+[INFO] [1797992694.734525310] [arm_controller]: [5. Move above place point] target=[0.531, 0.046, 0.441] ee=[0.531, 0.046, 0.441] ik_err=0.03 mm iters=1
+[INFO] [1797992695.734432377] [arm_controller]: [5. Move above place point] target=[0.482, 0.17, 0.416] ee=[0.482, 0.17, 0.416] ik_err=0.03 mm iters=1
+[INFO] [1797992696.734246058] [arm_controller]: [5. Move above place point] target=[0.451, 0.248, 0.4] ee=[0.451, 0.248, 0.4] ik_err=0.03 mm iters=1
+[INFO] [1797992696.933464507] [arm_controller]: phase <- 6. Descend to place
+[INFO] [1797992697.734327559] [arm_controller]: [6. Descend to place] target=[0.45, 0.25, 0.335] ee=[0.45, 0.25, 0.335] ik_err=0.04 mm iters=1
+[INFO] [1797992698.734579756] [arm_controller]: [6. Descend to place] target=[0.45, 0.25, 0.171] ee=[0.45, 0.25, 0.171] ik_err=0.04 mm iters=1
+[INFO] [1797992699.483463845] [arm_controller]: phase <- 7. Retreat
+[INFO] [1797992699.734157240] [arm_controller]: [7. Retreat] target=[0.45, 0.25, 0.126] ee=[0.45, 0.25, 0.126] ik_err=0.03 mm iters=1
+[INFO] [1797992700.734332112] [arm_controller]: [7. Retreat] target=[0.45, 0.25, 0.235] ee=[0.45, 0.25, 0.235] ik_err=0.01 mm iters=1
+[INFO] [1797992701.734416645] [arm_controller]: [7. Retreat] target=[0.45, 0.25, 0.344] ee=[0.45, 0.25, 0.344] ik_err=0.03 mm iters=1
+[INFO] [1797992702.033570281] [arm_controller]: phase <- 8. Return toward home
+[INFO] [1797992702.734113129] [arm_controller]: [8. Return toward home] target=[0.472, 0.218, 0.366] ee=[0.472, 0.218, 0.366] ik_err=0.01 mm iters=1
+[INFO] [1797992703.734362271] [arm_controller]: [8. Return toward home] target=[0.555, 0.099, 0.425] ee=[0.555, 0.099, 0.425] ik_err=0.02 mm iters=2
+[INFO] [1797992704.734107374] [arm_controller]: [8. Return toward home] target=[0.619, 0.006, 0.471] ee=[0.619, 0.006, 0.471] ik_err=0.04 mm iters=1
+[INFO] [1797992705.083526824] [arm_controller]: phase <- done
+[INFO] [1797992705.085324234] [arm_controller]: DONE: 447 targets tracked, max IK error 0.100 mm, 447 rows -> /demo/output/run_log.csv

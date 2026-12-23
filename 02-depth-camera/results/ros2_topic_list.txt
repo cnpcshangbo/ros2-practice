@@ -1,0 +1,14 @@
+Published topics:
+ * /camera/color/image_raw [sensor_msgs/msg/Image] 1 publisher
+ * /camera/depth/camera_info [sensor_msgs/msg/CameraInfo] 1 publisher
+ * /camera/depth/image_raw [sensor_msgs/msg/Image] 1 publisher
+ * /camera/depth/points [sensor_msgs/msg/PointCloud2] 1 publisher
+ * /detections [std_msgs/msg/String] 1 publisher
+ * /obstacle_markers [visualization_msgs/msg/MarkerArray] 1 publisher
+ * /parameter_events [rcl_interfaces/msg/ParameterEvent] 4 publishers
+ * /rosout [rcl_interfaces/msg/Log] 4 publishers
+
+Subscribed topics:
+ * /camera/depth/points [sensor_msgs/msg/PointCloud2] 1 subscriber
+ * /detections [std_msgs/msg/String] 1 subscriber
+

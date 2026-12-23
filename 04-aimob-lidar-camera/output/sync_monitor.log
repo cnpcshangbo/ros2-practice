@@ -1,0 +1,12 @@
+[INFO] [1797992906.208942463] [sync_monitor_node]: sync_monitor_node up: ApproximateTimeSynchronizer slop=0.05s
+[INFO] [1797992909.602930274] [sync_monitor_node]: sync {'pair': 10, 'dt_ms': 12.0, 'mean_abs_dt_ms': 12.0, 'n_points': 20666, 'image': '640x360', 'synthetic': True}
+[INFO] [1797992910.603194170] [sync_monitor_node]: sync {'pair': 20, 'dt_ms': 12.0, 'mean_abs_dt_ms': 12.0, 'n_points': 20666, 'image': '640x360', 'synthetic': True}
+[INFO] [1797992911.604246912] [sync_monitor_node]: sync {'pair': 30, 'dt_ms': 12.0, 'mean_abs_dt_ms': 12.0, 'n_points': 20666, 'image': '640x360', 'synthetic': True}
+[INFO] [1797992912.592984025] [sync_monitor_node]: sync {'pair': 40, 'dt_ms': 12.0, 'mean_abs_dt_ms': 12.0, 'n_points': 20666, 'image': '640x360', 'synthetic': True}
+[INFO] [1797992913.603762606] [sync_monitor_node]: sync {'pair': 50, 'dt_ms': 12.0, 'mean_abs_dt_ms': 12.0, 'n_points': 20666, 'image': '640x360', 'synthetic': True}
+[INFO] [1797992914.604052867] [sync_monitor_node]: sync {'pair': 60, 'dt_ms': 12.0, 'mean_abs_dt_ms': 12.0, 'n_points': 20666, 'image': '640x360', 'synthetic': True}
+[INFO] [1797992915.592882150] [sync_monitor_node]: sync {'pair': 70, 'dt_ms': 12.0, 'mean_abs_dt_ms': 12.0, 'n_points': 20666, 'image': '640x360', 'synthetic': True}
+[INFO] [1797992916.603181511] [sync_monitor_node]: sync {'pair': 80, 'dt_ms': 12.0, 'mean_abs_dt_ms': 12.0, 'n_points': 20666, 'image': '640x360', 'synthetic': True}
+[INFO] [1797992917.604051402] [sync_monitor_node]: sync {'pair': 90, 'dt_ms': 12.0, 'mean_abs_dt_ms': 12.0, 'n_points': 20666, 'image': '640x360', 'synthetic': True}
+[INFO] [1797992918.603493068] [sync_monitor_node]: sync {'pair': 100, 'dt_ms': 12.0, 'mean_abs_dt_ms': 12.0, 'n_points': 20666, 'image': '640x360', 'synthetic': True}
+[INFO] [1797992919.604653914] [sync_monitor_node]: sync {'pair': 110, 'dt_ms': 12.0, 'mean_abs_dt_ms': 12.0, 'n_points': 20666, 'image': '640x360', 'synthetic': True}

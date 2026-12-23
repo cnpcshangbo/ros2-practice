@@ -1,0 +1,14 @@
+[INFO] [1797992908.158391205] [synthetic_sensor_node]: synthetic_sensor_node up: /points + /camera/image_raw at 10.0 Hz (SYNTHETIC data, ROS2 practice Dec 2026)
+[INFO] [1797992908.295691796] [synthetic_sensor_node]: t=  0.1s frame=0 points=20666 image=640x360
+[INFO] [1797992909.291854087] [synthetic_sensor_node]: t=  1.1s frame=10 points=20666 image=640x360
+[INFO] [1797992910.291310418] [synthetic_sensor_node]: t=  2.1s frame=20 points=20666 image=640x360
+[INFO] [1797992911.291281806] [synthetic_sensor_node]: t=  3.1s frame=30 points=20666 image=640x360
+[INFO] [1797992912.292326301] [synthetic_sensor_node]: t=  4.1s frame=40 points=20666 image=640x360
+[INFO] [1797992913.292751262] [synthetic_sensor_node]: t=  5.1s frame=50 points=20666 image=640x360
+[INFO] [1797992914.292226623] [synthetic_sensor_node]: t=  6.1s frame=60 points=20666 image=640x360
+[INFO] [1797992915.292219013] [synthetic_sensor_node]: t=  7.1s frame=70 points=20666 image=640x360
+[INFO] [1797992916.291689458] [synthetic_sensor_node]: t=  8.1s frame=80 points=20666 image=640x360
+[INFO] [1797992917.292082968] [synthetic_sensor_node]: t=  9.1s frame=90 points=20666 image=640x360
+[INFO] [1797992918.292246961] [synthetic_sensor_node]: t= 10.1s frame=100 points=20666 image=640x360
+[INFO] [1797992919.291806706] [synthetic_sensor_node]: t= 11.1s frame=110 points=20666 image=640x360
+[INFO] [1797992920.152449237] [synthetic_sensor_node]: duration reached, shutting down
